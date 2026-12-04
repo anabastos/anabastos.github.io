@@ -551,16 +551,34 @@
     "title": "Sirikutico",
     "date": "21 de Novembro, 2026",
     "genero": [
-      "Drum n Bass"
+      "Drum n Bass",
+      "Gabber"
     ],
     "local": "Cafofinho",
     "content": [
       "flyer"
     ],
     "images": [
-      "assets/eventos/sirikutico-21-11/flyer-1.jpg"
+      "assets/eventos/sirikutico-21-11/flyer-1.jpg",
+      "assets/eventos/sirikutico-21-11/flyer-2.jpg"
     ],
     "instagram": "https://www.instagram.com/p/DfZqkzXFtSO/"
+  },
+  {
+    "title": "GambiConf — After Party",
+    "date": "28 de Novembro, 2026",
+    "genero": [
+      "Hardcore",
+      "Techno"
+    ],
+    "local": "Cafofinho Club",
+    "content": [
+      "flyer"
+    ],
+    "images": [
+      "assets/eventos/gambiconf-after-party-28-11/flyer-1.jpg"
+    ],
+    "instagram": "https://www.instagram.com/p/DgN8RtdyOPi/"
   },
   {
     "id": "2026-12-04-terminal-3",
@@ -568,12 +586,16 @@
     "date": "4 de Dezembro, 2026",
     "genero": [
       "EBM",
-      "pos-punk"
+      "pos-punk",
+      "EDM"
     ],
     "local": "Espaco Nobre",
     "content": [
       "flyer"
     ],
-    "instagram": "https://www.instagram.com/p/Df0NjICyRod/"
+    "instagram": "https://www.instagram.com/p/Df0NjICyRod/",
+    "images": [
+      "assets/eventos/terminal-goth-04-12/flyer-1.jpg"
+    ]
   }
 ]
